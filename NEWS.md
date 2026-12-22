@@ -1,3 +1,6 @@
+## 26.8.4 (22-12-2026)
+* Update Keycloak version to 26.8.4 (FKP-43)
+
 ## 26.8.3 (13-11-2026)
 * Fix the "Restart login" link shown after a wrong password for ECS member-tenant users (FKP-40)
 
